@@ -1,0 +1,9 @@
+{
+  "deviceID": "ROOM_101",
+  "timestamp": "2025 05 15 12:20:00",
+  "temperature": 22.5,
+  "humidity": 45,
+  "motion": false,
+  "CO": 0.03,
+  "CH4": 1.2
+}
