@@ -4,8 +4,6 @@ Basic electrical diagram
 
 <img width="1628" height="1424" alt="image" src="https://github.com/user-attachments/assets/52912a99-6467-49ba-8ee4-34d87f0e9d08" />
 
-.
-
 Figure A.1 – The basic electrical diagram of the connections of sensors and microcontrollers to each other
 
 .
@@ -15,8 +13,6 @@ Layout of the electrical circuit
 .
 
 <img width="721" height="901" alt="image" src="https://github.com/user-attachments/assets/be9d7443-aea4-4b8a-ab0c-c1ecc516b670" />
-
-.
 
 Figure B.1 – The layout is assembled according to the basic electrical scheme
 
@@ -50,7 +46,6 @@ Figure D.4 – Graph showing the state of humidity in the room
 
 Figure D.5 – Graph showing the state of the air in the room
 
-.
 
 
 
